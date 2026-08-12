@@ -1,0 +1,50 @@
+{
+  "subtitle": "Stay Connected",
+
+  "title": "Find Us On Social Media",
+
+  "description": "Follow OmuK Travellers for adventure stories, trekking updates and unforgettable journey moments.",
+
+  "follow": "Follow →",
+
+
+  "links": {
+
+    "facebook": {
+
+      "name": "Facebook",
+
+      "description": "Follow us for the latest trekking updates and events"
+
+    },
+
+
+    "instagram": {
+
+      "name": "Instagram",
+
+      "description": "See breathtaking moments from our journeys"
+
+    },
+
+
+    "youtube": {
+
+      "name": "YouTube",
+
+      "description": "Watch our travel vlogs and documentaries"
+
+    },
+
+
+    "linkedin": {
+
+      "name": "LinkedIn",
+
+      "description": "Connect with our community"
+
+    }
+
+  }
+
+}

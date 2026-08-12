@@ -1,0 +1,57 @@
+{
+"title":"Our Packages",
+
+"subtitle":"Explore With Us",
+
+
+"package1":{
+
+"title":"Great Wall tour",
+
+"description":"Experience the legendary Great Wall of China Mountains with us.",
+
+"location": "Beijing, China",
+
+"duration": "3 Days / 3 Nights"
+
+},
+
+
+"package2":{
+
+"title":"Guangzhou City Tour ",
+
+"description":"Explore the Guangzhou city and attend canton fair with us.",
+
+"location": "Guangzhou China",
+
+"duration": "3 Days / 3 Nights"
+
+},
+
+
+"package3":{
+
+"title":"Explore Kuala Lampur",
+
+"description":"Discover Batucaves, Genting Highlands and the Kuala Lampur city with us.",
+
+"location": "Kuala Lampur Malaysia",
+
+"duration": "3 Days / 3 Nights"
+
+},
+
+"package4":{
+
+"title":"Bandarban Tour",
+
+"description":"Explore all the tourist attractions in Bandarban.",
+
+"location": "Bandarban, Bangladesh",
+
+"duration": "3 Days / 2 Nights"
+
+}
+
+}

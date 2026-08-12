@@ -1,0 +1,43 @@
+{
+  "title": "Featured Journey",
+
+  "subtitle": "Adventure Stories",
+
+  "button": "View More",
+
+  "less": "Show Less",
+
+
+  "feature1": {
+
+    "title": "Taihang Expedition",
+
+    "location": "Henan, China",
+
+    "description": "The Taihang Mountains, known as the Himalayas of northern China—traversing them as the first Bangladeshi was truly an unforgettable experience. During this two-day journey, I encountered towering peaks and vistas reminiscent of America's Grand Canyon, while also making my way through the deep forests nestled within the mountains. Along the way, I even got to touch the clouds. We began our journey from Hankou Village at 8:00 AM. After covering approximately 22.5 kilometers, we arrived at Zhanggou Village, hidden among the mountains. We visited Xiaoding Viewpoint and Mid-Ridge Point while experiencing breathtaking mountain scenery. The next morning, we continued from Zhanggou Village through Xiaogou Valley to Baligou, where our extraordinary expedition ended with countless memories and stories. The challenging mountain trails, Despair Slope, and waterfalls reaching over 250-300 meters created unforgettable experiences. Being the first Bangladeshi to trek this route is a privilege that will remain a lifelong memory."
+
+  },
+
+
+  "feature2": {
+
+    "title": "Kristong Summit",
+
+    "location": "Bandarban, Bangladesh",
+
+    "description": "Ascending the beautiful hills of Bandarban and experiencing the raw beauty of Bangladesh's mountain landscapes."
+
+  },
+
+
+  "feature3": {
+
+    "title": "Bilaichori Expedition",
+
+    "location": "Rangamati, Bangladesh",
+
+    "description": "One of OmuK Travellers' earliest adventures exploring the hills, rivers and natural beauty of Bilaichori."
+
+  }
+
+}

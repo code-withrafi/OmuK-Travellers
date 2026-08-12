@@ -1,0 +1,50 @@
+{
+  "title": "Our Vision",
+
+  "subtitle": "Building a responsible future of travel",
+
+
+  "eco": {
+
+    "title": "Eco Tourism",
+
+    "tagline": "Protect the Paradise",
+
+    "description": "Journey into the heart of nature without leaving a footprint. Omuk focuses on fragile environments where conservation is key. Your journey helps protect the destinations you explore."
+
+  },
+
+
+  "responsible": {
+
+    "title": "Responsible Tourism",
+
+    "tagline": "Travel with Respect",
+
+    "description": "It’s not only where you go, but how you go. Omuk creates journeys that respect local cultures, support family businesses and maximize positive contributions to communities."
+
+  },
+
+
+  "sustainable": {
+
+    "title": "Sustainable Tourism",
+
+    "tagline": "Secure the Future of Travel",
+
+    "description": "Omuk balances environmental, economic and social impacts for long-term travel. We prioritize eco-friendly transportation and destinations protecting themselves from overtourism."
+
+  },
+
+
+  "adventure": {
+
+    "title": "Adventure Tourism",
+
+    "tagline": "Chase the Thrill",
+
+    "description": "Get your heart racing and your spirit soaring. Omuk combines physical challenges with raw discovery through trekking, kayaking and unforgettable adventures."
+
+  }
+
+}

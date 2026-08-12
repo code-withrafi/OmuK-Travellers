@@ -1,0 +1,97 @@
+{
+  "title": "Travel Gallery",
+
+  "subtitle": "Memories From Our Journeys",
+
+  "gallery1": {
+    "title": "Bilaichori Expedition",
+    "location": "Rangamati, Bangladesh",
+    "description": "Exploring breathtaking mountain trails and unforgettable landscapes."
+  },
+
+
+  "gallery2": {
+    "title": "Napittachora Trail",
+    "location": "Sitakundu, Bangladesh",
+    "description": "Discovering mountain beauty and unleashed waterfalls."
+  },
+
+
+  "gallery3": {
+    "title": "Taihang Expedition",
+    "location": "Henan, China",
+    "description": "A journey through breathtaking mountains, clouds and unforgettable experiences."
+  },
+
+
+  "gallery4": {
+    "title": "Kristong Summit",
+    "location": "Bandarban, Bangladesh",
+    "description": "Exploring the breathtaking mountain of Bandarban."
+  },
+
+  "gallery5": {
+  "title": "Pakutia Zamindar Bari",
+  "location": "Manikganj, Bangladesh",
+  "description": "A historic zamindari architecture and heritage site of Manikganj."
+},
+
+"gallery6": {
+  "title": "Sonaichhari Trail",
+  "location": "Sitakunda, Bangladesh",
+  "description": "A trail of hills, waterfalls, and natural beauty in Sitakunda."
+},
+
+"gallery7": {
+  "title": "Komoldoh Trail",
+  "location": "Sitakunda, Bangladesh",
+  "description": "A scenic trail with hills and waterfalls in Sitakunda."
+},
+
+"gallery8": {
+  "title": "Jhorjhori Trail",
+  "location": "Sitakunda, Bangladesh",
+  "description": "An attractive trail featuring green hills and waterfalls in Sitakunda."
+},
+"gallery9": {
+  "title": "Nialdri Lake",
+  "location": "Sunamganj, Bangladesh",
+  "description": "A scenic place with blue water, hills, and natural beauty."
+},
+
+"gallery10": {
+  "title": "Pattaya",
+  "location": "Thailand",
+  "description": "A vibrant tourist city with beaches and entertainment."
+},
+
+"gallery11": {
+  "title": "Shaolin Temple",
+  "location": "Henan, China",
+  "description": "A center of Chinese culture, Buddhist heritage, and martial arts."
+},
+
+"gallery12": {
+  "title": "Sri Lanka",
+  "location": "Sri Lanka",
+  "description": "A country of nature, history, and coastal beauty."
+},
+
+"gallery13": {
+  "title": "Kuala Lumpur",
+  "location": "Malaysia",
+  "description": "A city of modern architecture, culture, and urban life."
+},
+
+"gallery14": {
+  "title": "Beijing",
+  "location": "China",
+  "description": "A capital city blending ancient history and modern life."
+},
+
+"gallery15": {
+  "title": "Guangzhou",
+  "location": "China",
+  "description": "A city known for trade, culture, and modern development."
+}
+}
