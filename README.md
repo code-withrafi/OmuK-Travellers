@@ -188,7 +188,7 @@ src/localization/i18n.js
 
 ## 🎒 Travel Packages Section
 
-![Travel Packages Section](./screenshots/packages.png)
+![Travel Packages Section](./screenshots/package.png)
 
 ---
 
