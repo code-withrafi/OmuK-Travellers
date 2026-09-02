@@ -18,7 +18,7 @@ import enPackages from "./en/packages.json";
 import enSocial from "./en/social.json";
 import enFooter from "./en/footer.json";
 import enBrand from "./en/brand.json";
-
+import enBooking from "./en/booking.json";
 
 // Bengali Imports
 
@@ -33,7 +33,7 @@ import bnPackages from "./bn/packages.json";
 import bnSocial from "./bn/social.json";
 import bnFooter from "./bn/footer.json";
 import bnBrand from "./bn/brand.json";
-
+import bnBooking from "./bn/booking.json";
 
 i18n
 
@@ -70,7 +70,9 @@ social: enSocial,
 
 footer: enFooter,
 
-brand: enBrand
+brand: enBrand,
+
+booking: enBooking,
 
 }
 
@@ -105,6 +107,8 @@ social: bnSocial,
 footer: bnFooter,
 
 brand: bnBrand,
+
+booking: bnBooking,
 
 }
 

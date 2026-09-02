@@ -10,7 +10,12 @@ import Vision from "./sections/Vision";
 
 import Packages from "./sections/Packages";
 
+import TourBooking from "./sections/TourBooking";
+
 import SocialMedia from "./sections/SocialMedia";
+
+
+
 
 function Home(){
 
@@ -29,6 +34,8 @@ return (
 <Vision/>
 
 <Packages />
+
+<TourBooking />
 
 <SocialMedia />
 

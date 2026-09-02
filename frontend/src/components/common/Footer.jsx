@@ -30,7 +30,7 @@ return (
 
 <footer
 className="
-bg-[#273338]
+bg-[#2B5748]
 "
 >
 

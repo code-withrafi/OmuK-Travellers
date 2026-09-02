@@ -34,6 +34,11 @@ link:"#packages"
 },
 
 {
+name:"Booking",
+link:"#booking"
+},
+
+{
 name:"Contact",
 link:"#contact"
 }

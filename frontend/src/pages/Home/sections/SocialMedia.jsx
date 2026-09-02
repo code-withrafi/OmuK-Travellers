@@ -25,7 +25,7 @@ return (
   id="contact"
   className="
     py-24
-    bg-[#2B5748]
+    bg-[#273338]
     overflow-hidden
   "
 >
@@ -119,7 +119,7 @@ return (
 
             className="
               group
-              bg-[#273338]
+              bg-[#2B5748]
               rounded-3xl
               p-8
               text-center
@@ -138,7 +138,7 @@ return (
                 h-20
                 mx-auto
                 rounded-full
-                bg-[#273338]
+                bg-[#2B5748]
                 flex
                 items-center
                 justify-center
@@ -150,8 +150,8 @@ return (
               <Icon
                 size={38}
                 className="
-                  text-[#9CB080]
-                  group-hover:text-[#FFFAF3]
+                  text-[#f5f5f5]
+                  group-hover:text-[#dfefce]
                   transition
                 "
               />
@@ -200,7 +200,7 @@ return (
               className="
                 inline-block
                 mt-6
-                text-[#9CB080]
+                text-[#ffffff]
                 text-sm
               "
             >
