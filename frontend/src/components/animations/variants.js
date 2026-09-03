@@ -1,116 +1,69 @@
+const smoothEase = [0.22, 1, 0.36, 1];
+
+
 export const fadeUp = {
+  hidden: {
+    opacity: 0,
+    y: 50
+  },
 
-hidden:{
-
-opacity:0,
-
-y:60
-
-},
-
-
-show:{
-
-opacity:1,
-
-y:0,
-
-transition:{
-
-duration:0.8,
-
-ease:"easeOut"
-
-}
-
-}
-
-}
-
+  show: {
+    opacity: 1,
+    y: 0,
+    transition: {
+      duration: 0.9,
+      ease: smoothEase
+    }
+  }
+};
 
 
 export const fadeLeft = {
+  hidden: {
+    opacity: 0,
+    x: -50
+  },
 
-hidden:{
-
-opacity:0,
-
-x:-60
-
-},
-
-
-show:{
-
-opacity:1,
-
-x:0,
-
-transition:{
-
-duration:0.8
-
-}
-
-}
-
-}
-
+  show: {
+    opacity: 1,
+    x: 0,
+    transition: {
+      duration: 0.9,
+      ease: smoothEase
+    }
+  }
+};
 
 
 export const fadeRight = {
+  hidden: {
+    opacity: 0,
+    x: 50
+  },
 
-hidden:{
-
-opacity:0,
-
-x:60
-
-},
-
-
-show:{
-
-opacity:1,
-
-x:0,
-
-transition:{
-
-duration:0.8
-
-}
-
-}
-
-}
+  show: {
+    opacity: 1,
+    x: 0,
+    transition: {
+      duration: 0.9,
+      ease: smoothEase
+    }
+  }
+};
 
 
+export const scaleIn = {
+  hidden: {
+    opacity: 0,
+    scale: 0.94
+  },
 
-export const scaleIn={
-
-
-hidden:{
-
-opacity:0,
-
-scale:0.9
-
-},
-
-
-show:{
-
-opacity:1,
-
-scale:1,
-
-transition:{
-
-duration:0.8
-
-}
-
-}
-
-}
+  show: {
+    opacity: 1,
+    scale: 1,
+    transition: {
+      duration: 0.9,
+      ease: smoothEase
+    }
+  }
+};

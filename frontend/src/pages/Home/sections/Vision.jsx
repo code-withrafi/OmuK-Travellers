@@ -220,6 +220,7 @@ return (
               <h3
 
                 className="
+                  font-heading
                   text-2xl
                   font-bold
                   text-[#FFFAF3]
@@ -245,6 +246,7 @@ return (
               <p
 
                 className="
+                  font-elegant
                   mt-3
                   text-[#9CB080]
                   font-semibold
@@ -271,6 +273,7 @@ return (
               <p
 
                 className="
+                  font-body
                   mt-5
                   text-[#F5F5F5]
                   text-sm

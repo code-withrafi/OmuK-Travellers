@@ -2,6 +2,7 @@ import { motion } from "framer-motion";
 
 import { useTranslation } from "react-i18next";
 
+
 function About() {
 
 
@@ -28,7 +29,7 @@ function About() {
       <div
 
         className="
-          max-w-7xl
+          max-w-6xl
           mx-auto
           px-6
         "
@@ -42,8 +43,8 @@ function About() {
           className="
             grid
             md:grid-cols-2
-            gap-10
-            md:gap-12
+            gap-8
+            md:gap-10
             items-center
           "
 
@@ -61,34 +62,34 @@ function About() {
               md:order-2
               bg-[#2B5748]/40
               backdrop-blur-xl
-              rounded-3xl
-              p-6
-              sm:p-8
-              md:p-10
+              rounded-4xl
+              p-5
+              sm:p-4
+              md:p-7
               border
               border-white/10
             "
 
 
             initial={{
-              opacity:0,
-              x:80
+              opacity: 0,
+              x: 80
             }}
 
 
             whileInView={{
-              opacity:1,
-              x:0
+              opacity: 1,
+              x: 0
             }}
 
 
             viewport={{
-              once:true
+              once: true
             }}
 
 
             transition={{
-              duration:0.8
+              duration: 0.8
             }}
 
 
@@ -99,6 +100,7 @@ function About() {
             <p
 
               className="
+                font-body
                 text-[#9CB080]
                 uppercase
                 tracking-[0.3em]
@@ -119,7 +121,8 @@ function About() {
             <h2
 
               className="
-                mt-5
+                font-heading
+                mt-4
                 text-3xl
                 sm:text-4xl
                 md:text-5xl
@@ -142,7 +145,7 @@ function About() {
             <div
 
               className="
-                mt-6
+                mt-5
                 flex
                 items-center
                 gap-3
@@ -164,6 +167,7 @@ function About() {
               <p
 
                 className="
+                  font-body
                   text-[#9CB080]
                   font-semibold
                 "
@@ -185,7 +189,8 @@ function About() {
             <p
 
               className="
-                mt-6
+                font-body
+                mt-5
                 text-[#F5F5F5]
                 leading-relaxed
                 text-base
@@ -206,11 +211,13 @@ function About() {
             <p
 
               className="
-                mt-6
+                font-elegant
+                mt-5
                 italic
                 text-[#9CB080]
-                text-base
-                sm:text-lg
+                text-lg
+                sm:text-xl
+                font-medium
               "
 
             >
@@ -242,24 +249,24 @@ function About() {
 
 
             initial={{
-              opacity:0,
-              x:-80
+              opacity: 0,
+              x: -80
             }}
 
 
             whileInView={{
-              opacity:1,
-              x:0
+              opacity: 1,
+              x: 0
             }}
 
 
             viewport={{
-              once:true
+              once: true
             }}
 
 
             transition={{
-              duration:0.8
+              duration: 0.8
             }}
 
 
@@ -278,9 +285,9 @@ function About() {
               className="
                 rounded-3xl
                 w-full
-                h-[350px]
-                sm:h-[420px]
-                md:h-[520px]
+                h-[280px]
+                sm:h-[340px]
+                md:h-[410px]
                 object-cover
               "
 

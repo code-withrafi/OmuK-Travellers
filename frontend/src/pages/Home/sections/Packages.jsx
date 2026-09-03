@@ -227,6 +227,8 @@ p-6
 
 className="
 
+font-heading
+
 text-2xl
 
 font-bold
@@ -266,6 +268,8 @@ space-y-2
 
 className="
 
+font-body
+
 text-[#9CB080]
 
 font-semibold
@@ -290,6 +294,8 @@ text-sm
 <p
 
 className="
+
+font-body
 
 text-[#F5F5F5]
 
@@ -320,6 +326,8 @@ text-sm
 <p
 
 className="
+
+font-body
 
 mt-5
 

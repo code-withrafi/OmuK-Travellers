@@ -1,3 +1,4 @@
+
 import { motion } from "framer-motion";
 
 
@@ -19,6 +20,9 @@ function Button({ children, onClick, className = "" }) {
       }}
 
       className={`
+        relative
+        overflow-hidden
+        group
         px-8
         py-3
         rounded-full
@@ -34,7 +38,31 @@ function Button({ children, onClick, className = "" }) {
 
     >
 
-      {children}
+      <span className="relative z-10">
+        {children}
+      </span>
+
+
+      {/* Lightweight Shimmer */}
+
+      <span
+        className="
+          pointer-events-none
+          absolute
+          inset-0
+          -translate-x-full
+          bg-gradient-to-r
+          from-transparent
+          via-white/20
+          to-transparent
+          skew-x-[-20deg]
+          group-hover:translate-x-full
+          transition-transform
+          duration-700
+          ease-out
+        "
+      />
+
 
     </motion.button>
 

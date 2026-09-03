@@ -5,9 +5,14 @@
 
   "description": "Choose your destination, preferred date and number of travelers. Send us your booking request and we will get back to you.",
 
+  "name": {
+    "label": "Your Name",
+    "placeholder": "Enter your name"
+  },
+
   "destination": {
-    "label": "Choose Destination",
-    "placeholder": "Select a destination"
+    "label": "Choose Package",
+    "placeholder": "Select a package"
   },
 
   "date": {

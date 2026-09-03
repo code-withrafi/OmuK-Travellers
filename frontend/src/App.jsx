@@ -1,20 +1,52 @@
+import { useEffect, useState } from "react";
+
 import AppRouter from "./router/AppRouter";
 
 import PageTransition from "./components/common/PageTransition";
 
+import PageLoader from "./components/common/PageLoader";
 
-function App(){
+
+function App() {
 
 
-return (
+    const [loading, setLoading] = useState(true);
 
-<PageTransition>
 
-<AppRouter />
+    useEffect(() => {
 
-</PageTransition>
+        const timer = setTimeout(() => {
 
-)
+            setLoading(false);
+
+        }, 1200);
+
+
+        return () => {
+
+            clearTimeout(timer);
+
+        };
+
+    }, []);
+
+
+    return (
+
+        <>
+
+            {loading && <PageLoader />}
+
+
+            <PageTransition>
+
+                <AppRouter />
+
+            </PageTransition>
+
+        </>
+
+    );
 
 }
 

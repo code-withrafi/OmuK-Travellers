@@ -6,13 +6,13 @@ import { motion, AnimatePresence, animate } from "framer-motion";
 import LanguageSwitcher from "./LanguageSwitcher";
 import { useTranslation } from "react-i18next";
 
-function Navbar() {
-  const [open, setOpen] = useState(false);
 
+function Navbar() {
+
+  const [open, setOpen] = useState(false);
   const { t, i18n } = useTranslation();
 
   const navRef = useRef(null);
-
   const [activeIndex, setActiveIndex] = useState(0);
   const [hoverX, setHoverX] = useState(null);
 
@@ -20,48 +20,23 @@ function Navbar() {
   const ambienceX = useRef(0);
 
   const links = [
-    {
-      name: t("navbar.home"),
-      path: "#home",
-    },
-    {
-      name: t("navbar.gallery"),
-      path: "#gallery",
-    },
-    {
-      name: t("navbar.journeys"),
-      path: "#journeys",
-    },
-    {
-      name: t("navbar.about"),
-      path: "#about",
-    },
-    {
-      name: t("navbar.vision"),
-      path: "#vision",
-    },
-    {
-      name: t("navbar.packages"),
-      path: "#packages",
-    },
-    {
-      name: t("navbar.booking"),
-      path: "#booking",
-    },
-    {
-      name: t("navbar.contact"),
-      path: "#contact",
-    },
+    { name: t("navbar.home"), path: "#home" },
+    { name: t("navbar.gallery"), path: "#gallery" },
+    { name: t("navbar.journeys"), path: "#journeys" },
+    { name: t("navbar.about"), path: "#about" },
+    { name: t("navbar.vision"), path: "#vision" },
+    { name: t("navbar.packages"), path: "#packages" },
+    { name: t("navbar.booking"), path: "#booking" },
+    { name: t("navbar.contact"), path: "#contact" }
   ];
 
-  /*
-  ============================================================
-  ACTIVE SECTION DETECTION
-  ============================================================
-  */
+
+  /* Active Section Detection */
 
   useEffect(() => {
+
     const handleScroll = () => {
+
       const sections = links
         .map((link) => document.querySelector(link.path))
         .filter(Boolean);
@@ -69,54 +44,54 @@ function Navbar() {
       let currentIndex = 0;
 
       sections.forEach((section, index) => {
-        const rect = section.getBoundingClientRect();
 
-        if (rect.top <= 150) {
+        if (section.getBoundingClientRect().top <= 150)
           currentIndex = index;
-        }
+
       });
 
       setActiveIndex(currentIndex);
+
     };
 
     window.addEventListener("scroll", handleScroll, {
-      passive: true,
+      passive: true
     });
 
     handleScroll();
 
-    return () => {
+    return () =>
       window.removeEventListener("scroll", handleScroll);
-    };
+
   }, [i18n.language]);
 
-  /*
-  ============================================================
-  MOUSE SPOTLIGHT
-  ============================================================
-  */
+
+  /* Mouse Spotlight */
 
   useEffect(() => {
+
     if (!navRef.current) return;
 
     const nav = navRef.current;
 
     const handleMouseMove = (e) => {
-      const rect = nav.getBoundingClientRect();
 
+      const rect = nav.getBoundingClientRect();
       const x = e.clientX - rect.left;
 
       setHoverX(x);
-
       spotlightX.current = x;
 
       nav.style.setProperty(
         "--spotlight-x",
         `${x}px`
       );
+
     };
 
+
     const handleMouseLeave = () => {
+
       setHoverX(null);
 
       const activeItem = nav.querySelector(
@@ -126,9 +101,7 @@ function Navbar() {
       if (!activeItem) return;
 
       const navRect = nav.getBoundingClientRect();
-
-      const itemRect =
-        activeItem.getBoundingClientRect();
+      const itemRect = activeItem.getBoundingClientRect();
 
       const targetX =
         itemRect.left -
@@ -144,28 +117,26 @@ function Navbar() {
           damping: 20,
 
           onUpdate: (value) => {
+
             spotlightX.current = value;
 
             nav.style.setProperty(
               "--spotlight-x",
               `${value}px`
             );
-          },
+
+          }
         }
       );
+
     };
 
-    nav.addEventListener(
-      "mousemove",
-      handleMouseMove
-    );
 
-    nav.addEventListener(
-      "mouseleave",
-      handleMouseLeave
-    );
+    nav.addEventListener("mousemove", handleMouseMove);
+    nav.addEventListener("mouseleave", handleMouseLeave);
 
     return () => {
+
       nav.removeEventListener(
         "mousemove",
         handleMouseMove
@@ -175,16 +146,16 @@ function Navbar() {
         "mouseleave",
         handleMouseLeave
       );
+
     };
+
   }, [activeIndex]);
 
-  /*
-  ============================================================
-  ACTIVE ITEM AMBIENCE
-  ============================================================
-  */
+
+  /* Active Item Ambience */
 
   useEffect(() => {
+
     if (!navRef.current) return;
 
     const nav = navRef.current;
@@ -196,9 +167,7 @@ function Navbar() {
     if (!activeItem) return;
 
     const navRect = nav.getBoundingClientRect();
-
-    const itemRect =
-      activeItem.getBoundingClientRect();
+    const itemRect = activeItem.getBoundingClientRect();
 
     const targetX =
       itemRect.left -
@@ -214,33 +183,30 @@ function Navbar() {
         damping: 20,
 
         onUpdate: (value) => {
+
           ambienceX.current = value;
 
           nav.style.setProperty(
             "--ambience-x",
             `${value}px`
           );
-        },
+
+        }
       }
     );
+
   }, [activeIndex, i18n.language]);
 
-  /*
-  ============================================================
-  LINK CLICK
-  ============================================================
-  */
+
+  /* Link Click */
 
   const handleLinkClick = (index) => {
+
     setActiveIndex(index);
     setOpen(false);
+
   };
 
-  /*
-  ============================================================
-  RENDER
-  ============================================================
-  */
 
   return (
     <>
@@ -249,7 +215,7 @@ function Navbar() {
         animate={{ y: 0, opacity: 1 }}
         transition={{
           duration: 0.7,
-          ease: "easeOut",
+          ease: "easeOut"
         }}
         className="
           fixed
@@ -261,9 +227,7 @@ function Navbar() {
         "
       >
 
-        {/* ================================================= */}
-        {/* DESKTOP SPOTLIGHT NAVBAR */}
-        {/* ================================================= */}
+        {/* Desktop Navbar */}
 
         <div
           className="
@@ -274,6 +238,7 @@ function Navbar() {
             px-4
           "
         >
+
           <nav
             ref={navRef}
             className="
@@ -289,15 +254,10 @@ function Navbar() {
               backdrop-blur-xl
             "
             style={{
-              background:
-                "rgba(39, 51, 56, 0.88)",
-              minWidth: "fit-content",
+              background: "rgba(39, 51, 56, 0.88)",
+              minWidth: "fit-content"
             }}
           >
-
-            {/* ================================================= */}
-            {/* NAV CONTENT */}
-            {/* ================================================= */}
 
             <ul
               className="
@@ -311,7 +271,7 @@ function Navbar() {
               "
             >
 
-              {/* LOGO */}
+              {/* Logo */}
 
               <li
                 className="
@@ -323,11 +283,10 @@ function Navbar() {
                   mr-1
                 "
               >
+
                 <a
                   href="#home"
-                  onClick={() =>
-                    handleLinkClick(0)
-                  }
+                  onClick={() => handleLinkClick(0)}
                   className="
                     flex
                     items-center
@@ -338,6 +297,7 @@ function Navbar() {
                     select-none
                   "
                 >
+
                   <img
                     src="/Logo/logo2.png"
                     alt="OmuK Travellers Logo"
@@ -350,6 +310,7 @@ function Navbar() {
 
                   <span
                     className="
+                      font-heading
                       text-sm
                       font-bold
                       text-[#FFFAF3]
@@ -358,12 +319,16 @@ function Navbar() {
                   >
                     OmuK Travellers
                   </span>
+
                 </a>
+
               </li>
 
-              {/* NAVIGATION LINKS */}
+
+              {/* Navigation Links */}
 
               {links.map((link, idx) => (
+
                 <li
                   key={link.path}
                   className="
@@ -374,10 +339,12 @@ function Navbar() {
                     justify-center
                   "
                 >
+
                   <a
                     href={link.path}
                     data-index={idx}
                     onClick={(e) => {
+
                       e.preventDefault();
 
                       handleLinkClick(idx);
@@ -385,10 +352,12 @@ function Navbar() {
                       document
                         .querySelector(link.path)
                         ?.scrollIntoView({
-                          behavior: "smooth",
+                          behavior: "smooth"
                         });
+
                     }}
                     className={`
+                      font-body
                       relative
                       px-3
                       lg:px-4
@@ -411,10 +380,13 @@ function Navbar() {
                   >
                     {link.name}
                   </a>
+
                 </li>
+
               ))}
 
-              {/* LANGUAGE SWITCHER */}
+
+              {/* Language Switcher */}
 
               <li
                 className="
@@ -429,18 +401,17 @@ function Navbar() {
                   border-white/10
                 "
               >
+
                 <LanguageSwitcher
-                  currentLanguage={
-                    i18n.language
-                  }
+                  currentLanguage={i18n.language}
                 />
+
               </li>
 
             </ul>
 
-            {/* ================================================= */}
-            {/* 1. MOUSE SPOTLIGHT */}
-            {/* ================================================= */}
+
+            {/* Mouse Spotlight */}
 
             <div
               className="
@@ -455,8 +426,7 @@ function Navbar() {
                 duration-300
               "
               style={{
-                opacity:
-                  hoverX !== null ? 1 : 0,
+                opacity: hoverX !== null ? 1 : 0,
 
                 background: `
                   radial-gradient(
@@ -465,13 +435,12 @@ function Navbar() {
                     rgba(156, 176, 128, 0.18) 0%,
                     transparent 55%
                   )
-                `,
+                `
               }}
             />
 
-            {/* ================================================= */}
-            {/* 2. ACTIVE ITEM AMBIENCE */}
-            {/* ================================================= */}
+
+            {/* Active Item Ambience */}
 
             <div
               className="
@@ -491,16 +460,16 @@ function Navbar() {
                     rgba(156, 176, 128, 1) 0%,
                     transparent 100%
                   )
-                `,
+                `
               }}
             />
 
           </nav>
+
         </div>
 
-        {/* ================================================= */}
-        {/* MOBILE NAVBAR */}
-        {/* ================================================= */}
+
+        {/* Mobile Navbar */}
 
         <div
           className="
@@ -512,6 +481,7 @@ function Navbar() {
             border-white/10
           "
         >
+
           <div
             className="
               px-5
@@ -522,13 +492,11 @@ function Navbar() {
             "
           >
 
-            {/* LOGO */}
+            {/* Logo */}
 
             <a
               href="#home"
-              onClick={() =>
-                handleLinkClick(0)
-              }
+              onClick={() => handleLinkClick(0)}
               className="
                 flex
                 items-center
@@ -537,6 +505,7 @@ function Navbar() {
                 select-none
               "
             >
+
               <img
                 src="/Logo/logo2.png"
                 alt="OmuK Travellers Logo"
@@ -549,6 +518,7 @@ function Navbar() {
 
               <h1
                 className="
+                  font-heading
                   text-lg
                   font-bold
                   text-[#FFFAF3]
@@ -557,15 +527,15 @@ function Navbar() {
               >
                 OmuK Travellers
               </h1>
+
             </a>
 
-            {/* MENU BUTTON */}
+
+            {/* Menu Button */}
 
             <button
               type="button"
-              onClick={() =>
-                setOpen((prev) => !prev)
-              }
+              onClick={() => setOpen((prev) => !prev)}
               aria-label={
                 open
                   ? "Close navigation menu"
@@ -573,6 +543,7 @@ function Navbar() {
               }
               aria-expanded={open}
               className="
+                font-body
                 flex
                 items-center
                 justify-center
@@ -590,37 +561,36 @@ function Navbar() {
                 z-[120]
               "
             >
-              {open ? (
-                <X size={28} />
-              ) : (
-                <Menu size={28} />
-              )}
+
+              {open ? <X size={28} /> : <Menu size={28} />}
+
             </button>
 
           </div>
 
-          {/* ================================================= */}
-          {/* MOBILE MENU */}
-          {/* ================================================= */}
+
+          {/* Mobile Menu */}
 
           <AnimatePresence>
+
             {open && (
+
               <motion.div
                 initial={{
                   opacity: 0,
-                  height: 0,
+                  height: 0
                 }}
                 animate={{
                   opacity: 1,
-                  height: "auto",
+                  height: "auto"
                 }}
                 exit={{
                   opacity: 0,
-                  height: 0,
+                  height: 0
                 }}
                 transition={{
                   duration: 0.25,
-                  ease: "easeInOut",
+                  ease: "easeInOut"
                 }}
                 className="
                   relative
@@ -633,6 +603,7 @@ function Navbar() {
                   overflow-hidden
                 "
               >
+
                 <div
                   className="
                     px-6
@@ -643,30 +614,32 @@ function Navbar() {
                   "
                 >
 
-                  {/* MOBILE LINKS */}
+                  {/* Mobile Links */}
 
                   {links.map((link, idx) => (
+
                     <motion.a
                       key={link.path}
                       href={link.path}
                       onClick={() => {
+
                         handleLinkClick(idx);
 
                         setTimeout(() => {
+
                           document
                             .querySelector(link.path)
                             ?.scrollIntoView({
-                              behavior: "smooth",
+                              behavior: "smooth"
                             });
+
                         }, 50);
+
                       }}
-                      whileTap={{
-                        scale: 0.98,
-                      }}
-                      transition={{
-                        duration: 0.15,
-                      }}
+                      whileTap={{ scale: 0.98 }}
+                      transition={{ duration: 0.15 }}
                       className={`
+                        font-body
                         flex
                         items-center
                         w-full
@@ -690,9 +663,11 @@ function Navbar() {
                     >
                       {link.name}
                     </motion.a>
+
                   ))}
 
-                  {/* MOBILE LANGUAGE SWITCHER */}
+
+                  {/* Mobile Language Switcher */}
 
                   <div
                     className="
@@ -704,26 +679,30 @@ function Navbar() {
                       items-center
                     "
                   >
+
                     <LanguageSwitcher
-                      currentLanguage={
-                        i18n.language
-                      }
+                      currentLanguage={i18n.language}
                     />
+
                   </div>
 
                 </div>
+
               </motion.div>
+
             )}
+
           </AnimatePresence>
+
         </div>
 
       </motion.nav>
 
-      {/* ================================================= */}
-      {/* SPOTLIGHT STYLES */}
-      {/* ================================================= */}
+
+      {/* Spotlight Styles */}
 
       <style jsx>{`
+
         .spotlight-nav {
           --spotlight-x: 0px;
           --ambience-x: 0px;
@@ -757,9 +736,13 @@ function Navbar() {
               rgba(0, 0, 0, 0.2);
           z-index: 3;
         }
+
       `}</style>
+
     </>
   );
+
 }
+
 
 export default Navbar;

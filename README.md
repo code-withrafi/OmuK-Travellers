@@ -661,7 +661,21 @@ https://omuktravellers.vercel.app/
 
 #  License
 
-This project is developed for the **OmuK Travellers** tourism and travel platform.
+OmuK Travellers is proprietary software developed for the OmuK Travellers tourism and travel platform.
+
+Unless explicitly authorized by the copyright holder, no part of this project may be:
+
+1. Copied, reproduced, or redistributed
+2. Modified or adapted for redistribution
+3. Published or publicly repackaged
+4. Sold, sublicensed, or commercially exploited
+5. Used as the basis for another product or service
+
+The source code is provided for authorized development, evaluation, and demonstration purposes only. Permission to use, modify, or distribute this software beyond those purposes must be obtained from the copyright holder.
+
+Third-party libraries, frameworks, fonts, images, and other external assets used by this project remain subject to their respective licenses and terms of use.
+
+For licensing inquiries or permission requests, please contact the project owner.
 
 ```text
 © OmuK Travellers. All rights reserved.
